@@ -1,0 +1,324 @@
+[
+    {
+        "id": "47da2ec8-68cf-414f-8abd-ca66a046ad31",
+        "role": "ai",
+        "text": "Can you describe a situation where you had to make a difficult technical decision?",
+        "category": "situational",
+        "timestamp": "2026-03-13T13:27:58.059Z"
+    },
+    {
+        "id": "410ec582-49b5-4e4d-8ccb-0d3f5d7d954b",
+        "role": "user",
+        "text": "In one project, I had to decide whether to continue using an existing legacy module or refactor it for better scalability. The existing code worked but was hard to maintain and causing performance issues. After analyzing the risks and discussing with the team, I decided to refactor the module gradually instead of rewriting everything at once. This reduced risk while improving code quality and system performance. The decision helped maintain project timelines while improving long-term maintainability.",
+        "timestamp": "2026-03-13T13:28:21.710Z"
+    },
+    {
+        "id": "17e7726a-5a97-4193-b6ff-4b6e08b5f6e2",
+        "gaps": [],
+        "role": "ai",
+        "text": "Walk me through the most complex project you built using JavaScript (ES6).",
+        "score": 8,
+        "turnNo": 2,
+        "category": "technical",
+        "decision": "next_question",
+        "feedback": "Good decision-making skills",
+        "strengths": [
+            "Gradual refactoring approach"
+        ],
+        "timestamp": "2026-03-13T13:28:46.980Z"
+    },
+    {
+        "id": "265e6736-8e13-42b0-b6c4-50109a764c5a",
+        "role": "user",
+        "text": "One of the most complex projects I built using JavaScript (ES6) was a real-time chat and notification system. The application included user authentication, live messaging, and real-time updates using WebSockets. I used ES6 features like async/await, promises, arrow functions, and modules to structure the code efficiently. The project also involved API integration, state management, and performance optimization for handling multiple users simultaneously. This experience helped me design scalable and maintainable frontend and backend logic.",
+        "timestamp": "2026-03-13T13:29:27.627Z"
+    },
+    {
+        "id": "be5cb1c5-2155-4622-b839-1c8c1421788f",
+        "gaps": [],
+        "role": "ai",
+        "text": "Tell me about a time a production system you owned went down. How did you respond?",
+        "score": 8,
+        "turnNo": 3,
+        "category": "experience",
+        "decision": "next_question",
+        "feedback": "Strong situational awareness",
+        "strengths": [
+            "Async/await",
+            "Promises",
+            "Modules"
+        ],
+        "timestamp": "2026-03-13T13:29:52.610Z"
+    },
+    {
+        "id": "89446386-2f0d-46c8-93fb-d328486745ab",
+        "role": "user",
+        "text": "There was a situation where a production system went down due to a database connection issue. I immediately checked the application logs and monitoring tools to identify the root cause. After finding the issue, I restored the service and ensured the system was running normally. I communicated the status with the team and stakeholders during the process. Later, I implemented better monitoring, alerts, and preventive checks to reduce the chances of similar incidents in the future.",
+        "timestamp": "2026-03-13T13:30:07.643Z"
+    },
+    {
+        "id": "d121b514-b73a-46b1-988e-273d66d8c1f3",
+        "gaps": [
+            "Lacked clear metrics to measure success"
+        ],
+        "role": "ai",
+        "text": "How do you approach code quality and testing in a fast-moving team?",
+        "score": 8,
+        "turnNo": 4,
+        "category": "technical",
+        "decision": "next_question",
+        "feedback": "Responded effectively in a production system failure",
+        "strengths": [
+            "Identified root cause",
+            "Communicated with team and stakeholders"
+        ],
+        "timestamp": "2026-03-13T13:30:35.797Z"
+    },
+    {
+        "id": "9b457f41-be1c-478b-abba-46722a8da06b",
+        "role": "user",
+        "text": "In a fast-moving team, I maintain code quality by following clear coding standards and regular code reviews. I encourage writing unit tests and integration tests to ensure reliability. Automated CI/CD pipelines help run tests and detect issues early. I also focus on clean, modular code to make maintenance easier. This approach helps balance speed of development with stability and long-term maintainability.",
+        "timestamp": "2026-03-13T13:31:07.267Z"
+    },
+    {
+        "id": "cade2117-0510-43ab-add8-13cf8b2170da",
+        "gaps": [
+            "Lack of clear metrics for success",
+            "Insufficient emphasis on testing in code reviews"
+        ],
+        "role": "ai",
+        "text": "Can you explain how you measure the success of a React application?",
+        "score": 8,
+        "turnNo": 5,
+        "category": "follow_up",
+        "decision": "follow_up",
+        "feedback": "Could benefit from more detailed metrics",
+        "strengths": [
+            "Clear coding standards",
+            "Unit tests",
+            "Integration tests",
+            "Automated CI/CD pipelines"
+        ],
+        "timestamp": "2026-03-13T13:31:37.502Z"
+    },
+    {
+        "id": "c8f6a564-0997-4e7f-a93d-27d85d7b5d32",
+        "role": "user",
+        "text": "The success of a React application is measured through performance, user experience, and reliability. I evaluate metrics like page load time, rendering performance, and responsiveness. User engagement and feedback also indicate whether the application meets user needs. Additionally, I monitor error rates, scalability, and maintainability of the codebase. These factors together help determine if the application is delivering value and stability.",
+        "timestamp": "2026-03-13T13:31:55.702Z"
+    },
+    {
+        "id": "40ce82c4-ec75-44bd-8384-d638269f6d5e",
+        "gaps": [
+            "Lacked clear metrics to measure success"
+        ],
+        "role": "ai",
+        "text": "Describe a situation where you had to learn a new technology quickly under deadline.",
+        "score": 8,
+        "turnNo": 6,
+        "category": "behavioral",
+        "decision": "next_question",
+        "feedback": "Could benefit from more detailed metrics",
+        "strengths": [
+            "Balances speed with stability and maintainability"
+        ],
+        "timestamp": "2026-03-13T13:32:24.480Z"
+    },
+    {
+        "id": "3e220843-4891-4040-afdd-13550ed161e9",
+        "role": "user",
+        "text": "In one project, we needed to implement a feature using NestJS, which I had limited experience with at the time. Due to a tight deadline, I quickly studied the official documentation, explored examples, and built small prototypes to understand the framework. I applied the learning directly while developing the feature and tested each module carefully. This helped me deliver the required functionality within the deadline while gaining practical experience with the new technology.",
+        "timestamp": "2026-03-13T13:32:54.916Z"
+    },
+    {
+        "id": "2229be62-605c-4cb1-9b16-1b11460e38d8",
+        "gaps": [
+            "limited experience with NestJS at the time"
+        ],
+        "role": "ai",
+        "text": "What are the biggest technical challenges facing Senior React Developer roles in the next 2 years?",
+        "score": 8,
+        "turnNo": 7,
+        "category": "gd_topic",
+        "decision": "next_question",
+        "feedback": "Strong areas in learning new tech under deadline",
+        "strengths": [
+            "practical experience",
+            "direct application",
+            "testing carefully"
+        ],
+        "timestamp": "2026-03-13T13:33:26.889Z"
+    },
+    {
+        "id": "d5fbd4cc-f985-41fb-aa02-04251ee94e17",
+        "role": "user",
+        "text": "One major challenge will be managing performance at scale, especially with complex component trees and heavy interactive UIs. Another challenge is state management complexity as apps grow, requiring smarter patterns or libraries. Keeping up with evolving React features (like Server Components and concurrent rendering) will also be important. Integrating TypeScript and strong typing smoothly in large codebases remains a key focus. Finally, ensuring accessibility, security, and maintainability in fast‑moving environments will be essential.",
+        "timestamp": "2026-03-13T13:33:39.273Z"
+    },
+    {
+        "id": "d60ac438-229b-4224-bc29-9d079d570029",
+        "gaps": [
+            "none"
+        ],
+        "role": "ai",
+        "text": "If you found significant technical debt in a core system, how would you handle it?",
+        "score": 8,
+        "turnNo": 8,
+        "category": "situational",
+        "decision": "next_question",
+        "feedback": "Balances speed with stability and maintainability.",
+        "strengths": [
+            "situational",
+            "technical",
+            "experience",
+            "follow_up",
+            "behavioral"
+        ],
+        "timestamp": "2026-03-13T13:34:09.511Z"
+    },
+    {
+        "id": "57452b85-3dfc-40cd-8002-a643b88eee3e",
+        "role": "user",
+        "text": "If I found significant technical debt in a core system, I would first assess and prioritize the most critical issues based on risk and impact. I would plan incremental refactoring alongside ongoing development to avoid disruption. I’d ensure thorough testing and documentation during cleanup. Communication with stakeholders would be key to balance deadlines and quality. This approach reduces risk while gradually improving maintainability, performance, and scalability.",
+        "timestamp": "2026-03-13T13:34:20.405Z"
+    },
+    {
+        "id": "ac3d5b61-4dbe-4045-90d5-24f6598afcac",
+        "gaps": [
+            "none"
+        ],
+        "role": "ai",
+        "text": "How do you decide when to refactor vs rewrite a piece of code?",
+        "score": 8,
+        "turnNo": 9,
+        "category": "technical",
+        "decision": "next_question",
+        "feedback": "Could benefit from more detailed metrics to measure success",
+        "strengths": [
+            "situational",
+            "technical",
+            "experience",
+            "follow_up",
+            "gd_topic"
+        ],
+        "timestamp": "2026-03-13T13:34:51.779Z"
+    },
+    {
+        "id": "c67e9d16-bcc7-42e9-96b2-4043d517de95",
+        "role": "user",
+        "text": "I decide based on code complexity, maintainability, and risk. If the code has minor issues or can be improved incrementally, I refactor it. If it’s outdated, untestable, or blocking new features, I consider a rewrite. I also evaluate time, resources, and impact on existing functionality. The goal is to improve quality and scalability without disrupting the project or team productivity.",
+        "timestamp": "2026-03-13T13:35:00.230Z"
+    },
+    {
+        "id": "80bd4524-a856-496e-9cce-1671bbc7daf6",
+        "gaps": [
+            "Lack of clear metrics for success"
+        ],
+        "role": "ai",
+        "text": "What specific metrics would you use to measure success in this role?",
+        "score": 8,
+        "turnNo": 10,
+        "category": "follow_up",
+        "decision": "follow_up",
+        "feedback": "Refactor when maintainability is key, rewrite when stability is at risk.",
+        "strengths": [
+            "Code complexity evaluation",
+            "Time and resource consideration"
+        ],
+        "timestamp": "2026-03-13T13:35:32.894Z"
+    },
+    {
+        "id": "0229cf09-5dbe-4845-875c-045d9c48ca09",
+        "role": "user",
+        "text": "The success in this role can be measured through application performance, code quality, and delivery efficiency. Key metrics include page load time, system uptime, and error rates to ensure a stable application. I also consider code maintainability, test coverage, and successful deployments as indicators of quality. Additionally, meeting project deadlines, team collaboration, and user satisfaction are important metrics. These factors together reflect both technical impact and business value.",
+        "timestamp": "2026-03-13T13:35:54.714Z"
+    },
+    {
+        "id": "5f9df536-c0a8-4a2d-b5d2-d096d146ccca",
+        "gaps": [],
+        "role": "ai",
+        "text": "Tell me about a time you disagreed with a technical decision. How did you handle it?",
+        "score": 8,
+        "turnNo": 11,
+        "category": "behavioral",
+        "decision": "next_question",
+        "feedback": "Strong areas in situational and technical questions",
+        "strengths": [
+            "Balances speed with stability and maintainability",
+            "Balances speed with learning and testing",
+            "Balances speed with stability and maintainability",
+            "Balances speed with learning and testing",
+            "Balances speed with stability and maintainability"
+        ],
+        "timestamp": "2026-03-13T13:36:27.639Z"
+    },
+    {
+        "id": "78421587-a310-4714-8f64-55340b86bd7f",
+        "role": "user",
+        "text": "In one situation, I disagreed with a proposed technical approach for implementing a feature because I believed it could create performance and maintenance issues later. I respectfully shared my concerns with the team and explained an alternative solution with its benefits. We discussed the pros and cons together and evaluated the impact on the project timeline. In the end, we agreed on a balanced solution that improved maintainability while meeting the deadline. This experience showed the importance of open communication and collaborative decision-making.",
+        "timestamp": "2026-03-13T13:36:49.528Z"
+    },
+    {
+        "id": "37ab995f-c92a-4bf0-b3dc-73d48a8aa41d",
+        "gaps": [],
+        "role": "ai",
+        "text": "What specific areas do you need to improve on to increase your score?",
+        "score": 5,
+        "turnNo": 12,
+        "category": "follow_up",
+        "decision": "follow_up",
+        "feedback": "Answer noted.",
+        "strengths": [],
+        "timestamp": "2026-03-13T13:37:21.102Z"
+    },
+    {
+        "id": "38e325dc-48c8-4884-8740-1f0712960ecb",
+        "role": "user",
+        "text": "To increase my score, I would focus on deepening my expertise in advanced system design and large-scale architecture. I also aim to improve my knowledge of performance optimization and scalable distributed systems. Additionally, I want to strengthen my skills in automated testing and DevOps practices to enhance reliability and deployment efficiency. Continuous learning and hands-on experimentation with new technologies and best practices will help me grow further in this role.",
+        "timestamp": "2026-03-13T13:37:45.776Z"
+    },
+    {
+        "id": "8e8df0ce-17b0-4b55-9c4b-c9c16f1cc791",
+        "gaps": [
+            "behavioral"
+        ],
+        "role": "ai",
+        "text": "Design a high-traffic system using Typescript. Walk me through your approach.",
+        "score": 8,
+        "turnNo": 13,
+        "category": "problem_solving",
+        "decision": "next_question",
+        "feedback": "Improvement needed in behavioral questions",
+        "strengths": [
+            "situational",
+            "technical",
+            "follow-up",
+            "gd_topic"
+        ],
+        "timestamp": "2026-03-13T13:38:14.070Z"
+    },
+    {
+        "id": "49261b3d-bdfd-49df-9d66-19312365f028",
+        "role": "user",
+        "text": "When designing a high-traffic system using TypeScript, I first focus on clear architecture and scalability. I would structure the backend using Node.js with TypeScript and follow a modular architecture such as microservices or well-separated modules.\n\nI would ensure the system can handle high load by implementing load balancing, caching (e.g., Redis), and horizontal scaling. Efficient database design with indexing, connection pooling, and optimized queries is also important.\n\nFor reliability, I include proper error handling, logging, monitoring, and rate limiting. I also implement asynchronous processing with queues for heavy tasks.\n\nFinally, I focus on type safety, maintainable code, automated testing, and CI/CD pipelines to ensure the system remains stable and scalable as traffic grows.",
+        "timestamp": "2026-03-13T13:38:30.837Z"
+    },
+    {
+        "id": "4ada4f3b-058d-4d58-96cb-22282289b0ee",
+        "gaps": [
+            "Lack of specific details on caching implementation"
+        ],
+        "role": "ai",
+        "text": "Thank you for completing the interview. Generating your report...",
+        "score": 8,
+        "turnNo": null,
+        "category": null,
+        "decision": "wrap_up",
+        "feedback": "Clear architecture and scalability are crucial for high-traffic systems.",
+        "strengths": [
+            "Modular architecture",
+            "Efficient database design"
+        ],
+        "timestamp": "2026-03-13T13:39:41.320Z"
+    }
+]
